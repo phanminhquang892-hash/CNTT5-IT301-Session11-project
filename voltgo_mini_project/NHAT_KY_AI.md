@@ -17,4 +17,5 @@
 ## 3. Mã AI viết cho bạn ở Phần 2: một chỗ AI viết sai hoặc chưa đủ và cách bạn phát hiện
 
 Đã kiểm tra tiền sạc tại 0, 10, 30, 35 kWh và bảng giá khác; lọc hai phiên xong liên tiếp, giữ nguyên đầu vào
-Chưa kiểm thử tích hợp vì nhóm A chưa hoàn thiện
+Đã chạy bộ test công khai và bộ test bổ sung: 16 test đạt
+Nhóm A cũng được hỗ trợ hoàn thiện trong cuộc trò chuyện này, không đáp ứng quy định AI-0
